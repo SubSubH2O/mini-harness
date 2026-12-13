@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.DS_Store
+.env
+temp/
+.mini_harness/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+frontend/node_modules/
+frontend/dist/

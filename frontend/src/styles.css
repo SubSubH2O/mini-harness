@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased selection:bg-blue-500/30;
+  }
+}
+
+.prose-chat p {
+  @apply my-1.5 leading-relaxed;
+}
+.prose-chat p:first-child {
+  @apply mt-0;
+}
+.prose-chat p:last-child {
+  @apply mb-0;
+}
+.prose-chat h1,
+.prose-chat h2,
+.prose-chat h3 {
+  @apply font-semibold text-zinc-50 mt-3 mb-1.5;
+}
+.prose-chat ul,
+.prose-chat ol {
+  @apply pl-5 my-1.5 space-y-1;
+}
+.prose-chat ul {
+  @apply list-disc;
+}
+.prose-chat ol {
+  @apply list-decimal;
+}
+.prose-chat code {
+  @apply bg-zinc-900/90 border border-zinc-800 px-1.5 py-0.5 rounded text-xs font-mono text-blue-300;
+}
+.prose-chat pre {
+  @apply bg-zinc-950 border border-zinc-800 rounded-lg p-3 my-2 overflow-x-auto;
+}
+.prose-chat pre code {
+  @apply bg-transparent border-0 p-0 text-zinc-200;
+}
+.prose-chat table {
+  @apply w-full border-collapse my-2.5 text-xs border border-zinc-800 rounded-lg overflow-hidden;
+}
+.prose-chat thead {
+  @apply bg-zinc-950/90;
+}
+.prose-chat th {
+  @apply border border-zinc-800 px-3 py-2 text-left font-semibold text-zinc-200;
+}
+.prose-chat td {
+  @apply border border-zinc-800 px-3 py-1.5 text-zinc-300;
+}
+.prose-chat tbody tr:nth-child(even) {
+  @apply bg-zinc-950/40;
+}
